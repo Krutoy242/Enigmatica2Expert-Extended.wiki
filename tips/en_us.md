@@ -1,0 +1,73 @@
+### en_us Tips
+- **Automation is key!**
+- **Always craft extras.**
+- No more capturing Ghasts for the `Angel Ring`!
+- Go through the Controls. Lots of mods have features that need to be bound to a key.
+- **Never spend 6 minutes doing something by hand when you can spend 6 hours to automate it.**
+- **Mekanism Cables** tend to cause lag, be careful not to overuse them.
+- Press `Backspace` to go to the previous recipe in JEI.
+- Instead of using filled `buckets` in recipes, you can use filled `Portable Tanks` for batch crafting.
+- Beware the effects of poor **nutrition** (Hotkey N). Seemingly random debuffs can stem from a bad diet.
+- To loot a dragon, `right-click` it with an empty hand.
+- Keep your `item cables` short. Not only does it speed up the overall transfer, it is also easier on the server.
+- Use `F7` to see the light levels, `F9` to see the chunk borders, and `Ctrl+B` to see the biome borders.
+- Press `Shift/Sneak` over your grave to retrieve your items.
+- Holding the _Drawer Key_ in your off-hand will automatically lock a newly placed Storage Drawer.
+- The Immersive Petroleum `Pumpjack` needs an Immersive Engineering `Fluid Pipe` to bedrock to function.
+- `Mob Spawners` can be moved by using a `Drop Of Evil` on them, or by carrying them. (`Right-shift + Click` by default)
+- `Starlight Transmutation` gives you access to `End Stone` without ever going to The End.
+- You can put the Astral Sorcery `Linking Wand` in your offhand, and it won't stop linking.
+- **/xu_powersharing** allows you to share Extra Utilities **Grid Power** with anyone on your server.
+- **/foodlist size** shows you how many different foods you already ate.
+- **/undo_excavation** can undo **Ore Excavator**
+- **/wandOops** can undo the **Better Builder's Wand**
+- `Astral Sorcery Rituals` (and linked Ritual Anchors) act as `Chunkloaders`.
+- `Horologium` only appears every 36 days, next night after `Solar Eclipse`.
+- **Mystical Agriculture** plants have a 5%% chance of dropping **2 seeds** when harvested with left click.
+- There are many different valid fuels for the Tinkers' Construct `Smeltery`, all with different attributes.
+- `Pile of Ashes` from the Nether are a great early game fuel source.
+- The `Akashic Tome` is a portable bookshelf capable of holding all of your informational books and guides.
+- A 13x13x13 `Compact Machine` is large enough for all of your **Thaumcraft** needs, and will prevent flux from spreading to your base.
+- Growing `Sugar Cane` on Rustic's _Fertile Soil_ does not require an adjacent water source.
+- Under NO circumstances activate `Veinminer` while working around `AE2 networks`!
+- `Mob Farms` will lag less if spread out over a large area. The main load comes from mobs pathing away from each other.
+- **NuclearCraft** machines automatically convert Mekanism **gases** into their fluid forms, and vice-versa.
+- Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
+- Applied Energistics `Interfaces` are grouped together by their name in the `Interface Terminal` (can be named in an anvil).
+- The `Advanced Morphing Tool` (Morphing Tool crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
+- Starting at **20**, for every **`10 + 5n`** new foods eaten you get **+2 shanks**. **n** increments every **n** milestones. First 5 milestones: **20**, **35**, **50**, **70**, **90**.
+- The Cyclic `Sack of Holding` can move Collector Crystals from Astral Sorcery **(only for decoration purposes)**.
+- `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
+- A `Skeleton` that falls in Witch Water become a `Wither Skeleton`. `Squid` -> `Ghast`.
+- `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
+- `Ender Lily` grows faster on End Stone. Get it in `Stone Barrel`s.
+- Hover over an item and press `Y` to show it in nearby `Chest`s.
+- A stack of `Steelleaves` in your hotbar will dramactically fast repair items with the **Synergy** trait.
+- `Building Gadgets` can take items from ME network. Just `shift-right-click` on a `Security Terminal` with the gadget.
+- The `Maim Trap` from Dark Utilities is the best way to kill mobs on high **difficulty**.
+- Higher _High Oven_s output more `heat`.
+- When you pick a `Core Sample`, it's automatically added to your map. Change your map (default key "J") to `topography` mode to see Mineral Deposits.
+- The Ice Bomb from Twilight Forest turns even flowing `Lava` into `Obsidian`.
+- Press `Shift+F` to lock stairs rotation.
+- You can `shear` Creepers.
+- 6+ mods support **JEI dragging** for item filters, just like `EnderIO`.
+- Stop killing Ghasts to make **Ghast Tears**. They cry every 60 seconds if you stay near.
+- **Nether Portals** can be classical `2x3`, but also `1x2`, `1x3` and `2x2`.
+- [MP] Hover over an item in a GUI and press `Shift+T` to show it in chat.
+- [MP] `Crouch + right-click` another player to give them an item.
+- [MP] Hold `F4` to ping a block.
+- **PSI Energy** restores when you gather **XP**.
+- Calm down the fastest tool by press "`\`".
+- Press "`Shift+F8`" to refresh your sound device.
+- `Fluid Tank` from Ender IO - When trashing items in **lava**, a tiny amount of more **lava** will be produced.
+- `Carry on` mob spawner trigger more mobs to spawn.
+- Game stages actually not prohibiting anything.
+- `Traveler's Backpack` would gone if you fall into the Void
+- Full `Backpacks` in AE2 system cause lags, or even **cant be taken out**.
+- `Industrial Wires` - cheapest way to convert between RF and EU.
+- `Ctrl+Delete` thrashes item from inventory.
+- `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC
+- Right-Click `Openblock's Tank` with Liquid XP to receive experience.
+- Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
+- Almost every E2E-E player has blown up a `Matter Fabricator` at least once.
+- Putting Fluid Bus on a IE Fluid Tank **cause lag**

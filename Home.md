@@ -1,1 +1,7 @@
-### Welcome to the Enigmatica2Expert-Extended wiki!
+# Help
+
+> Welcome to E2E-E Wiki!
+
+## Tips:
+- [English](tips/en_us.md)
+- [Russian](tips/ru_ru.md)
