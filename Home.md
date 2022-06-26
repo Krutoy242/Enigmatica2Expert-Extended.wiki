@@ -3,5 +3,5 @@
 > Welcome to E2E-E Wiki!
 
 ## Tips:
-- [English](tips/en_us.md)
-- [Russian](tips/ru_ru.md)
+- [English](English-tips.md)
+- [Russian](Russian-Tips.md)
