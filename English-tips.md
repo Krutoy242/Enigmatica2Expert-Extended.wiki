@@ -1,4 +1,3 @@
-### en_us Tips
 - **Automation is key!**
 - **Always craft extras.**
 - No more capturing Ghasts for the `Angel Ring`!
