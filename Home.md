@@ -7,4 +7,4 @@
 - [Russian](Russian-Tips)
 
 ## TConstruct
-- [Armory Stats]("dev/TCon/stats/Armory Stats.csv")
+- [Armory Stats]("https://github.com/Krutoy242/Enigmatica2Expert-Extended/dev/TCon/stats/Armory Stats.csv")
