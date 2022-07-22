@@ -70,3 +70,4 @@
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
 - Almost every E2E-E player has blown up a `Matter Fabricator` at least once.
 - Putting Fluid Bus on a IE Fluid Tank **cause lag**
+- Use **Horologrium** stasis to kill **Chaos Guardian**
