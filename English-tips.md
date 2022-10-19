@@ -21,23 +21,23 @@
 - **/undo_excavation** can undo **Ore Excavator**
 - **/wandOops** can undo the **Better Builder's Wand**
 - `Astral Sorcery Rituals` (and linked Ritual Anchors) act as `Chunkloaders`.
-- `Horologium` only appears every 36 days, next night after `Solar Eclipse`.
+- `Horologium` only appears every 36 days, the next night after a `Solar Eclipse`.
 - **Mystical Agriculture** plants have a 5%% chance of dropping **2 seeds** when harvested with left click.
 - There are many different valid fuels for the Tinkers' Construct `Smeltery`, all with different attributes.
 - `Pile of Ashes` from the Nether are a great early game fuel source.
 - The `Akashic Tome` is a portable bookshelf capable of holding all of your informational books and guides.
 - A 13x13x13 `Compact Machine` is large enough for all of your **Thaumcraft** needs, and will prevent flux from spreading to your base.
-- Growing `Sugar Cane` on Rustic's _Fertile Soil_ does not require an adjacent water source.
+- Growing `Sugar Cane` on _Fertile Soil_ or _Fertilized Dirt_ does not require an adjacent water source.
 - Under NO circumstances activate `Veinminer` while working around `AE2 networks`!
 - `Mob Farms` will lag less if spread out over a large area. The main load comes from mobs pathing away from each other.
-- **NuclearCraft** machines automatically convert Mekanism **gases** into their fluid forms, and vice-versa.
+- **NuclearCraft** machines automatically convert Mekanism **gasses** into their fluid forms, and vice-versa.
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
 - Applied Energistics `Interfaces` are grouped together by their name in the `Interface Terminal` (can be named in an anvil).
 - The `Advanced Morphing Tool` (Morphing Tool crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
 - Starting at **20**, for every **`10 + 5n`** new foods eaten you get **+2 shanks**. **n** increments every **n** milestones. First 5 milestones: **20**, **35**, **50**, **70**, **90**.
 - The Cyclic `Sack of Holding` can move Collector Crystals from Astral Sorcery **(only for decoration purposes)**.
 - `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
-- A `Skeleton` that falls in Witch Water become a `Wither Skeleton`. `Squid` -> `Ghast`.
+- A `Skeleton` that falls in Witch Water becomes a `Wither Skeleton`. `Squid` -> `Ghast`.
 - `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
 - `Ender Lily` grows faster on End Stone. Get it in `Stone Barrel`s.
 - Hover over an item and press `Y` to show it in nearby `Chest`s.
@@ -45,7 +45,7 @@
 - `Building Gadgets` can take items from ME network. Just `shift-right-click` on a `Security Terminal` with the gadget.
 - The `Maim Trap` from Dark Utilities is the best way to kill mobs on high **difficulty**.
 - Higher _High Oven_s output more `heat`.
-- When you pick a `Core Sample`, it's automatically added to your map. Change your map (default key "J") to `topography` mode to see Mineral Deposits.
+- When you pick up a `Core Sample`, it's automatically added to your map. Change your map (default key "J") to `topography` mode to see Mineral Deposits.
 - The Ice Bomb from Twilight Forest turns even flowing `Lava` into `Obsidian`.
 - Press `Shift+F` to lock stairs rotation.
 - You can `shear` Creepers.
@@ -60,8 +60,8 @@
 - Press "`Shift+F8`" to refresh your sound device.
 - `Fluid Tank` from Ender IO - When trashing items in **lava**, a tiny amount of more **lava** will be produced.
 - `Carry on` mob spawner trigger more mobs to spawn.
-- Game stages actually not prohibiting anything.
-- `Traveler's Backpack` would gone if you fall into the Void
+- Game stages don't actually prohibit anything.
+- The `Traveler's Backpack` disappears if you fall into the Void
 - Full `Backpacks` in AE2 system cause lags, or even **cant be taken out**.
 - `Industrial Wires` - cheapest way to convert between RF and EU.
 - `Ctrl+Delete` thrashes item from inventory.
@@ -70,4 +70,4 @@
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
 - Almost every E2E-E player has blown up a `Matter Fabricator` at least once.
 - Putting Fluid Bus on a IE Fluid Tank **cause lag**
-- Use **Horologrium** stasis to kill **Chaos Guardian**
+- Use **Horologrium** stasis to kill the **Chaos Guardian**
