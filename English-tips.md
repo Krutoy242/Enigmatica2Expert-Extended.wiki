@@ -61,7 +61,6 @@
 - `Fluid Tank` from Ender IO - When trashing items in **lava**, a tiny amount of more **lava** will be produced.
 - `Carry on` mob spawner trigger more mobs to spawn.
 - Game stages don't actually prohibit anything.
-- The `Traveler's Backpack` disappears if you fall into the Void
 - Full `Backpacks` in AE2 system cause lags, or even **cant be taken out**.
 - `Industrial Wires` - cheapest way to convert between RF and EU.
 - `Ctrl+Delete` thrashes item from inventory.
