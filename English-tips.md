@@ -34,7 +34,6 @@
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
 - Applied Energistics `Interfaces` are grouped together by their name in the `Interface Terminal` (can be named in an anvil).
 - The `Advanced Morphing Tool` (Morphing Tool crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
-- Starting at **20**, for every **`10 + 5n`** new foods eaten you get **+2 shanks**. **n** increments every **n** milestones. First 5 milestones: **20**, **35**, **50**, **70**, **90**.
 - The Cyclic `Sack of Holding` can move Collector Crystals from Astral Sorcery **(only for decoration purposes)**.
 - `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
 - A `Skeleton` that falls in Witch Water becomes a `Wither Skeleton`. `Squid` -> `Ghast`.
@@ -70,3 +69,4 @@
 - Almost every E2E-E player has blown up a `Matter Fabricator` at least once.
 - Putting Fluid Bus on a IE Fluid Tank **cause lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
+- You can spill `Milk` in **The Nether**
