@@ -70,3 +70,8 @@
 - Putting Fluid Bus on a IE Fluid Tank **cause lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
 - You can spill `Milk` in **The Nether**
+- **Nocturnal Powder** can be used to spawn rare mobs such as _Blizz_
+- Blood Magic `Teleposers` allow for easy long-range transportation of Botania **Mana Pools** and Astral Temple **Crystals**. Even works with Sparks!
+- `/integrateddyanmics networkdiagnostics` is great to find out what exactly you did with ID that's destroying **TPS**
+- `Need Vis?` Place the `Arcane Workbench` in the **Twilight Forest**!
+- _Environmental Tech_ multiblocks can `share blocks`!
