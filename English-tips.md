@@ -40,7 +40,7 @@
 - `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
 - `Ender Lily` grows faster on End Stone. Get it in `Stone Barrel`s.
 - Hover over an item and press `Y` to show it in nearby `Chest`s.
-- A stack of `Steelleaves` in your hotbar will dramactically fast repair items with the **Synergy** trait.
+- A stack of `Steeleaves` in your hotbar will dramatically fast repair with the **Synergy** trait
 - `Building Gadgets` can take items from ME network. Just `shift-right-click` on a `Security Terminal` with the gadget.
 - The `Maim Trap` from Dark Utilities is the best way to kill mobs on high **difficulty**.
 - Higher _High Oven_s output more `heat`.
@@ -66,7 +66,6 @@
 - `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC
 - Right-Click `Openblock's Tank` with Liquid XP to receive experience.
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
-- Almost every E2E-E player has blown up a `Matter Fabricator` at least once.
 - Putting Fluid Bus on a IE Fluid Tank **cause lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
 - You can spill `Milk` in **The Nether**
