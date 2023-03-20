@@ -50,7 +50,6 @@
 - You can `shear` Creepers.
 - 6+ mods support **JEI dragging** for item filters, just like `EnderIO`.
 - Stop killing Ghasts to make **Ghast Tears**. They cry every 60 seconds if you stay near.
-- **Nether Portals** can be classical `2x3`, but also `1x2`, `1x3` and `2x2`.
 - [MP] Hover over an item in a GUI and press `Shift+T` to show it in chat.
 - [MP] `Crouch + right-click` another player to give them an item.
 - [MP] Hold `F4` to ping a block.
@@ -74,3 +73,5 @@
 - `/integrateddyanmics networkdiagnostics` is great to find out what exactly you did with ID that's destroying **TPS**
 - `Need Vis?` Place the `Arcane Workbench` in the **Twilight Forest**!
 - _Environmental Tech_ multiblocks can `share blocks`!
+- Stand and sneak on **Experience Pylon** to dump XP
+- `Heads` with NBT tags in ME terminal cause FPS lag
