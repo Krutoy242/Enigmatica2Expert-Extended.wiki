@@ -73,6 +73,5 @@
 - `/integrateddyanmics networkdiagnostics` is great to find out what exactly you did with ID that's destroying **TPS**
 - `Need Vis?` Place the `Arcane Workbench` in the **Twilight Forest**!
 - _Environmental Tech_ multiblocks can `share blocks`!
-- Stand and sneak on **Experience Pylon** to dump XP
 - `Heads` with NBT tags in ME terminal cause FPS lag
 - Press "`Shift+C`" to crawl
