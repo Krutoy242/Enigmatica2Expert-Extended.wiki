@@ -34,7 +34,6 @@
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
 - Applied Energistics `Interfaces` are grouped together by their name in the `Interface Terminal` (can be named in an anvil).
 - The `Advanced Morphing Tool` (Morphing Tool crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
-- The Cyclic `Sack of Holding` can move Collector Crystals from Astral Sorcery **(only for decoration purposes)**.
 - `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
 - A `Skeleton` that falls in Witch Water becomes a `Wither Skeleton`. `Squid` -> `Ghast`.
 - `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
