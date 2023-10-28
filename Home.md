@@ -4,7 +4,8 @@
 
 ## Tips:
 - [English](English-tips)
-- [Russian](Russian-Tips)
+- [中文](Chinese-Tips)
+- [Русский](Russian-Tips)
 
 ## TConstruct
 - [Armory Stats](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Armory%20Stats.csv)
