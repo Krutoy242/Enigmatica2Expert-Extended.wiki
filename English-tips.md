@@ -13,7 +13,7 @@
 - Press `Shift/Sneak` over your grave to retrieve your items.
 - Holding the _Drawer Key_ in your off-hand will automatically lock a newly placed Storage Drawer.
 - The Immersive Petroleum `Pumpjack` needs an Immersive Engineering `Fluid Pipe` to bedrock to function.
-- `Mob Spawners` can be moved by using a `Drop Of Evil` on them, or by carrying them. (`Right-shift + Click` by default)
+- `Mob Spawners` can be moved by using a `Drop Of Evil` on them, or by carrying them. (`Shift + Right-Click` by default)
 - `Starlight Transmutation` gives you access to `End Stone` without ever going to The End.
 - You can put the Astral Sorcery `Linking Wand` in your offhand, and it won't stop linking.
 - **/xu_powersharing** allows you to share Extra Utilities **Grid Power** with anyone on your server.
@@ -21,7 +21,7 @@
 - **/undo_excavation** can undo **Ore Excavator**
 - **/wandOops** can undo the **Better Builder's Wand**
 - `Astral Sorcery Rituals` (and linked Ritual Anchors) act as `Chunkloaders`.
-- `Horologium` only appears every 36 days, the next night after a `Solar Eclipse`.
+- `Horologium` only appears every 36 days, the night after a `Solar Eclipse`.
 - **Mystical Agriculture** plants have a 5%% chance of dropping **2 seeds** when harvested with left click.
 - There are many different valid fuels for the Tinkers' Construct `Smeltery`, all with different attributes.
 - `Pile of Ashes` from the Nether are a great early game fuel source.
@@ -58,7 +58,7 @@
 - Game stages don't actually prohibit anything.
 - Full `Backpacks` in AE2 system cause lags, or even **cant be taken out**.
 - `Industrial Wires` - cheapest way to convert between RF and EU.
-- `Ctrl+Delete` thrashes item from inventory.
+- `Ctrl+Delete` trashes item from inventory.
 - `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC
 - Right-Click `Openblock's Tank` with Liquid XP to receive experience.
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
