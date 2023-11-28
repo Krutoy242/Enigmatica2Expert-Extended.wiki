@@ -62,7 +62,7 @@
 - `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC
 - Right-Click `Openblock's Tank` with Liquid XP to receive experience.
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
-- Putting Fluid Bus on a IE Fluid Tank **cause lag**
+- Putting a Fluid Bus on an IE Fluid Tank **causes lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
 - You can spill `Milk` in **The Nether**
 - **Nocturnal Powder** can be used to spawn rare mobs such as _Blizz_
