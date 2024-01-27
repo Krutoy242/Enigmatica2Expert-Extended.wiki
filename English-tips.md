@@ -33,7 +33,7 @@
 - **NuclearCraft** machines automatically convert Mekanism **gasses** into their fluid forms, and vice-versa.
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
 - Applied Energistics `Interfaces` are grouped together by their name in the `Interface Terminal` (can be named in an anvil).
-- The `Advanced Morphing Tool` (Morphing Tool crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
+- The `Advanced Omniwand` (Omniwand crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
 - `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
 - A `Skeleton` that falls in Witch Water becomes a `Wither Skeleton`. `Squid` -> `Ghast`.
 - `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
