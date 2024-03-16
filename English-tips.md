@@ -72,3 +72,4 @@
 - _Environmental Tech_ multiblocks can `share blocks`!
 - `Heads` with NBT tags in ME terminal cause FPS lag
 - Press "`Shift+C`" to crawl
+- The OP command `/bcore_util regenchunk` regenerates the entire chunk.
