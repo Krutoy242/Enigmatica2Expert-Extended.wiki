@@ -42,7 +42,6 @@
 - A stack of `Steeleaves` in your hotbar will dramatically fast repair with the **Synergy** trait
 - `Building Gadgets` can take items from ME network. Just `shift-right-click` on a `Security Terminal` with the gadget.
 - The `Maim Trap` from Dark Utilities is the best way to kill mobs on high **difficulty**.
-- Higher _High Oven_s output more `heat`.
 - The Ice Bomb from Twilight Forest turns even flowing `Lava` into `Obsidian`.
 - Press `Shift+F` to lock stairs rotation.
 - You can `shear` Creepers.
@@ -73,3 +72,4 @@
 - `Heads` with NBT tags in ME terminal cause FPS lag
 - Press "`Shift+C`" to crawl
 - The OP command `/bcore_util regenchunk` regenerates the entire chunk.
+- Use the command `/tmg_deathlist [TAB] [TAB]` to assist in locating your grave.
