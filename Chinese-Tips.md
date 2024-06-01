@@ -73,3 +73,4 @@
 - 同时按下 "`Shift+C`"，你就可以爬了。这不是骂人。
 - OP 命令 `/bcore_util regenchunk` 用于重新生成整个区块。
 - 使用命令 `/tmg_deathlist [TAB] [TAB]` 可以帮助您找到您的墓地。
+- **飞溅的水瓶**可以扑灭着火的实体。

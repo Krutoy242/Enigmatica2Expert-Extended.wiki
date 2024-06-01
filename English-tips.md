@@ -73,3 +73,4 @@
 - Press "`Shift+C`" to crawl
 - The OP command `/bcore_util regenchunk` regenerates the entire chunk.
 - Use the command `/tmg_deathlist [TAB] [TAB]` to assist in locating your grave.
+- **Splash Water Bottle** can extinguish entities on fire.
