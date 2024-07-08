@@ -15,3 +15,6 @@
 - [Stats](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Stats.csv)
 - [Traits](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Traits.csv)
 
+## Developing
+
+- [Dev environment](Dev-Environment)
