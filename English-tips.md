@@ -63,7 +63,6 @@
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
 - Putting a Fluid Bus on an IE Fluid Tank **causes lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
-- You can spill `Milk` in **The Nether**
 - **Nocturnal Powder** can be used to spawn rare mobs such as _Blizz_
 - Blood Magic `Teleposers` allow for easy long-range transportation of Botania **Mana Pools** and Astral Temple **Crystals**. Even works with Sparks!
 - `/integrateddynamics networkdiagnostics` is great to find out what exactly you did with ID that's destroying **TPS**
