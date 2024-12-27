@@ -3,9 +3,9 @@
 > Welcome to E2E-E Wiki!
 
 ## Tips:
-- [English](English-tips)
-- [中文](Chinese-Tips)
-- [Русский](Russian-Tips)
+- [English](Tips/English)
+- [中文](Tips/Chinese)
+- [Русский](Tips/Russian)
 
 ## TConstruct
 - [Armory Stats](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Armory%20Stats.csv)
@@ -17,4 +17,5 @@
 
 ## Developing
 
-- [Dev environment](Dev-Environment)
+- [Dev environment](Dev/Environment)
+- [Recipe Guidelines](Dev/Recipe-Guidelines)
