@@ -73,3 +73,4 @@
 - OP 命令 `/bcore_util regenchunk` 用于重新生成整个区块。
 - 使用命令 `/tmg_deathlist [TAB] [TAB]` 可以帮助您找到您的墓地。
 - **飞溅的水瓶**可以扑灭着火的实体。
+- 在**Patchouli**书中将鼠标悬停在物品上时，按 "`R`" 或 "`U`" 可查看其配方。
