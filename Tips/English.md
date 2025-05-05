@@ -74,3 +74,4 @@
 - Use the command `/tmg_deathlist [TAB] [TAB]` to assist in locating your grave.
 - **Splash Water Bottle** can extinguish entities on fire.
 - Press "`R`" or "`U`" while hovering over an item in the **Patchouli** book to view its recipes.
+- You can **deconstruct TCon tools** by placing them into output slot.
