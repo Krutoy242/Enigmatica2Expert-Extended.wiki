@@ -41,3 +41,7 @@ Recommended mods to install for ease of development:
 | ![ZenRecipeReload](https://media.forgecdn.net/avatars/thumbnails/875/257/30/30/638297518410895292.png) | [**ZenRecipeReload**](https://www.curseforge.com/minecraft/mc-mods/zenrecipereload)<br>Reload recipes for CraftTweaker 1.12.2. ⚠️ Important for `.zs` files editing. |
 | ![ProbeZS](https://i.imgur.com/tBzKEW2.png) | [**ProbeZS**](https://github.com/friendlyhj/ProbeZS)<br>Satellite for ZenScript IntelliSense. |
 | ![TellMe](https://media.forgecdn.net/avatars/thumbnails/12/512/30/30/635530490575584180.png) | [**TellMe**](https://www.curseforge.com/minecraft/mc-mods/tellme)<br>Outputs registry dumps and other information about the game. |
+
+## Git Filters
+
+This repository uses Git filters to standardize configuration files. To enable them, run the `git config` commands found in the comments of the `.gitattributes` file. This only needs to be done once after cloning.
