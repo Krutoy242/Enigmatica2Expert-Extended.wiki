@@ -28,7 +28,6 @@
 - The `Akashic Tome` is a portable bookshelf capable of holding all of your informational books and guides.
 - A 13x13x13 `Compact Machine` is large enough for all of your **Thaumcraft** needs, and will prevent flux from spreading to your base.
 - Growing `Sugar Cane` on _Fertile Soil_ or _Fertilized Dirt_ does not require an adjacent water source.
-- Under NO circumstances activate `Veinminer` while working around `AE2 networks`!
 - `Mob Farms` will lag less if spread out over a large area. The main load comes from mobs pathing away from each other.
 - **NuclearCraft** machines automatically convert Mekanism **gasses** into their fluid forms, and vice-versa.
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
