@@ -45,3 +45,13 @@ Recommended mods to install for ease of development:
 ## Git Filters
 
 This repository uses Git filters to standardize configuration files. To enable them, run the `git config` commands found in the comments of the `.gitattributes` file. This only needs to be done once after cloning.
+
+## .gitignore
+
+**TL/DR**: Use `git add -f ...` to add files in `resources/contenttweaker` dir.
+
+All files in `resources/contenttweaker/` `blockstates/` and `models/` directories are ignored by default. This allowing to prevent flooding .git history with default .json files that ContentTweaker generating themselves. But sometimes you need to manually edit state or model of the block, which required `--forced` flag.
+<!--
+Command to show all files presented in history but ignored:
+> git ls-files --ignored --cached --exclude-standard
+-->
