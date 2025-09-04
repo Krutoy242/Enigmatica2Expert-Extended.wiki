@@ -55,3 +55,54 @@ All files in `resources/contenttweaker/` `blockstates/` and `models/` directorie
 Command to show all files presented in history but ignored:
 > git ls-files --ignored --cached --exclude-standard
 -->
+
+<!--
+
+VSCode extension:
+
+Add this object to `%USERPROFILE%\.vscode\extensions\raylras.zenscript-intelli-sense-0.29.1\language\ZenScript.tmLanguage.json`
+
+repository/string/patterns
+
+{
+  "name": "string.template.zs",
+  "begin": "`",
+  "beginCaptures": {
+    "0": {
+      "name": "punctuation.definition.string.begin.zs"
+    }
+  },
+  "end": "`",
+  "endCaptures": {
+    "0": {
+      "name": "punctuation.definition.string.end.zs"
+    }
+  },
+  "patterns": [
+    {
+      "name": "expression.interpolated.zs",
+      "begin": "\\${",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.template-expression.begin.zs"
+        }
+      },
+      "end": "}",
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.template-expression.end.zs"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#expressions"
+        }
+      ]
+    },
+    {
+      "include": "#string-character-escape"
+    }
+  ]
+}
+
+-->
