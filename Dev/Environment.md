@@ -54,6 +54,17 @@ All files in `resources/contenttweaker/` `blockstates/` and `models/` directorie
 <!--
 Command to show all files presented in history but ignored:
 > git ls-files --ignored --cached --exclude-standard
+
+Command to concat all files in directory (useful for AI):
+› find scripts/do -name '*.zs' -print0 | xargs -0 -I {} sh -c 'echo "--- {} ---"; cat "{}"'
+
+Command to show all commits that changing same files:
+› git log --oneline abc123..HEAD -- $(git diff-tree --no-commit-id --name-only -r abc123)
+
+Command to optimize all the .png files:
+› ./pngquant.exe 128 resources/**/*.png --skip-if-larger --ext .png --strip --verbose --force
+› ./oxipng.exe resources/**/*.png --alpha --strip all
+
 -->
 
 <!--
