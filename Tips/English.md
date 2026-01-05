@@ -75,3 +75,4 @@
 - Press "`R`" or "`U`" while hovering over an item in the **Patchouli** book to view its recipes.
 - You can **deconstruct TCon tools** by placing them into output slot.
 - `Crook` with `Fortune` yields up to 2x Redstone from **Red Orchid**. **This also works with Tinkers' Construct Crooks!**
+- `Immersive Engineering` multiblocks cause notable FPS lag.  **`Entity Culling** could be handy here!****`
