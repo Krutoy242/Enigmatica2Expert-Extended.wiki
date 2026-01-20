@@ -44,3 +44,10 @@ Rationale: Items with variable NBT tags (e.g., charge levels) can cause issues w
 ![](https://i.imgur.com/Ej8czJx.png)
 
 Rationale: Mixing items from vastly different progression stages can create progression inconsistencies and balance issues.
+
+## Tooling
+
+When adding recipes, use [Craft.zs](https://github.com/Krutoy242/Craft.zs) library, including modded crafting methods: 
+- ![](https://is.gd/rwdlH4 "Arcane Workbench")![](https://is.gd/TQRbxa "Crucible")![](https://is.gd/e9guy0 "Runic Matrix")![](https://is.gd/bqGKt0 "Blood Altar")![](https://is.gd/GHcxlQ "Thermionic Fabricator")![](https://is.gd/6lQbg1 "Carpenter")
+
+This will make recipe creating code clean and consistant.
