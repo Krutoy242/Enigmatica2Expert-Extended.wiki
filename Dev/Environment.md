@@ -62,8 +62,8 @@ Command to show all commits that changing same files:
 › git log --oneline abc123..HEAD -- $(git diff-tree --no-commit-id --name-only -r abc123)
 
 Command to optimize all the .png files:
-› ./pngquant.exe 128 resources/**/*.png --skip-if-larger --ext .png --strip --verbose --force
-› ./oxipng.exe resources/**/*.png --alpha --strip all
+› pngquant.exe 128 resources/**/*.png --skip-if-larger --ext .png --strip --verbose --force
+› oxipng.exe resources/**/*.png --alpha --strip all
 
 -->
 
