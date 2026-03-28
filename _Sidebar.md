@@ -6,6 +6,7 @@
 * Developing
   - [Dev environment](Environment)
   - [Recipe Guidelines](Recipe-Guidelines)
+  - [FTBQuests](FTBQuests)
 * TConstruct
   - [Armory Stats](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Armory%20Stats.csv)
   - [Arrow Shaft Stats](https://github.com/Krutoy242/Enigmatica2Expert-Extended/blob/master/dev/tools/tcon/stats/Arrow%20Shaft%20Stats.csv)
