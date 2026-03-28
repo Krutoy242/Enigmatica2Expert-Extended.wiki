@@ -43,7 +43,6 @@
 - The `Maim Trap` from Dark Utilities is the best way to kill mobs on high **difficulty**.
 - The Ice Bomb from Twilight Forest turns even flowing `Lava` into `Obsidian`.
 - Press `Shift+F` to lock stairs rotation.
-- You can `shear` Creepers.
 - 6+ mods support **JEI dragging** for item filters, just like `EnderIO`.
 - [MP] Hover over an item in a GUI and press `Shift+T` to show it in chat.
 - [MP] `Crouch + right-click` another player to give them an item.
@@ -76,3 +75,5 @@
 - You can **deconstruct TCon tools** by placing them into output slot.
 - `Crook` with `Fortune` yields up to 2x Redstone from **Red Orchid**. **This also works with Tinkers' Construct Crooks!**
 - `Immersive Engineering` multiblocks cause notable FPS lag.  **`Entity Culling** could be handy here!****`
+- Any player can change their nickname with the **/nick** command.
+- You can restock **Lunch Bag/Box** by right-clicking inventory with food.
