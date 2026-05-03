@@ -3,9 +3,8 @@
 - No more capturing Ghasts for the `Angel Ring`!
 - Go through the Controls. Lots of mods have features that need to be bound to a key.
 - **Never spend 6 minutes doing something by hand when you can spend 6 hours to automate it.**
-- **Mekanism Cables** tend to cause lag, be careful not to overuse them.
 - Press `Backspace` to go to the previous recipe in JEI.
-- Instead of using filled `buckets` in recipes, you can use filled `Portable Tanks` for batch crafting.
+- Instead of using filled `buckets` in recipes, you can use filled unstackable `Tanks`.
 - Beware the effects of poor **nutrition** (Hotkey N). Seemingly random debuffs can stem from a bad diet.
 - To loot a dragon, `right-click` it with an empty hand.
 - Keep your `item cables` short. Not only does it speed up the overall transfer, it is also easier on the server.
@@ -14,7 +13,6 @@
 - Holding the _Drawer Key_ in your off-hand will automatically lock a newly placed Storage Drawer.
 - The Immersive Petroleum `Pumpjack` needs an Immersive Engineering `Fluid Pipe` to bedrock to function.
 - `Mob Spawners` can be moved by using a `Drop Of Evil` on them, or by carrying them. (`Shift + Right-Click` by default)
-- `Starlight Transmutation` gives you access to `End Stone` without ever going to The End.
 - You can put the Astral Sorcery `Linking Wand` in your offhand, and it won't stop linking.
 - **/xu_powersharing** allows you to share Extra Utilities **Grid Power** with anyone on your server.
 - **/foodlist size** shows you how many different foods you already ate.
@@ -35,7 +33,6 @@
 - The `Advanced Omniwand` (Omniwand crafted with 4 gears) is a good way to get all wrenches early. It also helps to keep your inventory neat.
 - `Drawers` can be accessed via the Cooking For Blockheads `Floor`.
 - A `Skeleton` that falls in Witch Water becomes a `Wither Skeleton`. `Squid` -> `Ghast`.
-- `Cursed Earth` spawns `Wither Skeletons` in `Nether Fortress`es.
 - `Ender Lily` grows faster on End Stone. Get it in `Stone Barrel`s.
 - Hover over an item and press `Y` to show it in nearby `Chest`s.
 - A stack of `Steeleaves` in your hotbar will dramatically fast repair with the **Synergy** trait
@@ -52,11 +49,10 @@
 - Press "`Shift+F8`" to refresh your sound device.
 - `Fluid Tank` from Ender IO - When trashing items in **lava**, a tiny amount of more **lava** will be produced.
 - `Carry on` mob spawner trigger more mobs to spawn.
-- Game stages don't actually prohibit anything.
 - Full `Backpacks` in AE2 system cause lags, or even **cant be taken out**.
 - `Industrial Wires` - cheapest way to convert between RF and EU.
 - `Ctrl+Delete` trashes item from inventory.
-- `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC
+- `Inventory System Storage` can't be accessed directly, but work with hoppers and VAULTOPIC.
 - Right-Click `Openblock's Tank` with Liquid XP to receive experience.
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
 - Putting a Fluid Bus on an IE Fluid Tank **causes lag**
