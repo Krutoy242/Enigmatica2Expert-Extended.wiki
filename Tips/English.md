@@ -73,3 +73,4 @@
 - `Immersive Engineering` multiblocks cause notable FPS lag.  **`Entity Culling** could be handy here!****`
 - Any player can change their nickname with the **/nick** command.
 - You can restock **Lunch Bag/Box** by right-clicking inventory with food.
+- Throw **Mud Balls** to turn blocks brown!
