@@ -1,0 +1,76 @@
+- **Automação é a chave!**
+- **Sempre fabrique extras.**
+- Chega de capturar Ghasts para o `Angel Ring`!
+- Confira os Controles. Muitos mods têm recursos que precisam ser vinculados a uma tecla.
+- **Nunca gaste 6 minutos fazendo algo à mão quando você pode gastar 6 horas para automatizá-lo.**
+- Pressione `Backspace` para voltar à receita anterior no JEI.
+- Em vez de usar `buckets` cheios em receitas, você pode usar `Tanks` cheios não empilháveis.
+- Cuidado com os efeitos de uma **nutrição** ruim (tecla N). Debuffs aparentemente aleatórios podem vir de uma dieta ruim.
+- Para saquear um dragão, `clique com o botão direito` nele com a mão vazia.
+- Mantenha seus `cabos de itens` curtos. Além de acelerar a transferência geral, exige menos do servidor.
+- Use `F7` para ver os níveis de luz, `F9` para ver as bordas dos chunks e `Ctrl+B` para ver as bordas dos biomas.
+- Pressione `Shift/Agachar` sobre sua lápide para recuperar seus itens.
+- Segurar a _Drawer Key_ na mão secundária trancará automaticamente qualquer Storage Drawer recém-colocado.
+- A `Pumpjack` do Immersive Petroleum precisa de um `Fluid Pipe` do Immersive Engineering até a bedrock para funcionar.
+- `Mob Spawners` podem ser movidos usando um `Drop Of Evil` neles, ou carregando-os. (`Shift + Clique Direito` por padrão)
+- Você pode colocar a `Linking Wand` do Astral Sorcery na mão secundária e ela não parará de vincular.
+- **/xu_powersharing** permite compartilhar **Grid Power** do Extra Utilities com qualquer pessoa no seu servidor.
+- **/foodlist size** mostra quantos alimentos diferentes você já comeu.
+- **/undo_excavation** pode desfazer o **Ore Excavator**
+- **/wandOops** pode desfazer a **Better Builder's Wand**
+- `Astral Sorcery Rituals` (e Ritual Anchors vinculados) atuam como `Chunkloaders`.
+- `Horologium` só aparece a cada 36 dias, na noite seguinte a um `Solar Eclipse`.
+- Plantações do **Mystical Agriculture** têm 5%% de chance de derrubar **2 sementes** quando colhidas com o clique esquerdo.
+- Existem vários combustíveis válidos para a `Smeltery` do Tinkers' Construct, todos com atributos diferentes.
+- `Pile of Ashes` do Nether são uma ótima fonte de combustível no início do jogo.
+- O `Akashic Tome` é uma estante portátil capaz de guardar todos os seus livros informativos e guias.
+- Uma `Compact Machine` 13x13x13 é grande o suficiente para todas as suas necessidades de **Thaumcraft** e impedirá que o Flux se espalhe para sua base.
+- Cultivar `Sugar Cane` em _Fertile Soil_ ou _Fertilized Dirt_ não requer uma fonte de água adjacente.
+- `Mob Farms` causarão menos lag se espalhadas por uma área grande. A carga principal vem dos mobs tentando desviar uns dos outros.
+- Máquinas do **NuclearCraft** convertem automaticamente **gases** do Mekanism em suas formas fluidas e vice-versa.
+- Use os `botões de baú do Quark` no seu inventário! Eles ajudam muito no gerenciamento de armazenamento no início do jogo.
+- `Interfaces` do Applied Energistics são agrupadas pelo nome no `Interface Terminal` (podem ser nomeadas em uma bigorna).
+- A `Advanced Omniwand` (Omniwand fabricada com 4 engrenagens) é uma boa forma de ter todas as wrenches cedo. Também ajuda a manter o inventário organizado.
+- `Drawers` podem ser acessados através do `Floor` do Cooking For Blockheads.
+- Um `Skeleton` que cai em Witch Water vira um `Wither Skeleton`. `Squid` -> `Ghast`.
+- `Ender Lily` cresce mais rápido em End Stone. Obtenha em `Stone Barrels`.
+- Passe o mouse sobre um item e pressione `Y` para mostrá-lo nos `Baús` próximos.
+- Um pack de `Steeleaves` na sua hotbar reparará drasticamente rápido com o trait **Synergy**
+- `Building Gadgets` podem pegar itens da rede ME. Basta dar `Shift + clique direito` em um `Security Terminal` com o gadget.
+- A `Maim Trap` do Dark Utilities é a melhor forma de matar mobs em **dificuldade** alta.
+- A Ice Bomb da Twilight Forest transforma até `Lava` corrente em `Obsidian`.
+- Pressione `Shift+F` para travar a rotação das escadas.
+- Mais de 6 mods suportam **arrastar do JEI** para filtros de itens, assim como o `EnderIO`.
+- [MP] Passe o mouse sobre um item em uma GUI e pressione `Shift+T` para mostrá-lo no chat.
+- [MP] `Agachar + clique direito` em outro jogador entrega um item a ele.
+- [MP] Segure `F4` para marcar (ping) um bloco.
+- A **Energia PSI** é restaurada quando você coleta **XP**.
+- Acalme a ferramenta mais rápida pressionando "`\`".
+- Pressione "`Shift+F8`" para atualizar seu dispositivo de som.
+- `Fluid Tank` do Ender IO — Ao descartar itens na **lava**, uma pequena quantidade a mais de **lava** será produzida.
+- `Carry On` em mob spawner faz mais mobs surgirem.
+- `Backpacks` cheias no sistema AE2 causam lag, ou podem até **não conseguir ser retiradas**.
+- `Industrial Wires` — forma mais barata de converter entre RF e EU.
+- `Ctrl+Delete` descarta o item do inventário.
+- `Inventory System Storage` não pode ser acessado diretamente, mas funciona com funis e VAULTOPIC.
+- Clique com o botão direito no `Openblock's Tank` com Liquid XP para receber experiência.
+- Quer o comando **/home**? Fabrique `Stable Ender Pearl` + `Chat Detector`!
+- Colocar um Fluid Bus em um IE Fluid Tank **causa lag**
+- Use estase de **Horologium** para matar o **Chaos Guardian**
+- **Nocturnal Powder** pode ser usado para gerar mobs raros como o _Blizz_
+- `Teleposers` do Blood Magic permitem transporte fácil de longa distância de **Mana Pools** do Botania e **Crystals** do Astral Temple. Funciona até com Sparks!
+- `/integrateddynamics networkdiagnostics` é ótimo para descobrir exatamente o que você fez com ID que está destruindo o **TPS**
+- `Precisa de Vis?` Coloque a `Arcane Workbench` na **Twilight Forest**!
+- Multiblocos do _Environmental Tech_ podem `compartilhar blocos`!
+- `Cabeças` com tags NBT no ME Terminal causam lag de FPS
+- Pressione "`Shift+C`" para rastejar
+- O comando de OP `/bcore_util regenchunk` regenera o chunk inteiro.
+- Use o comando `/tmg_deathlist [TAB] [TAB]` para ajudar a localizar sua lápide.
+- **Splash Water Bottle** pode apagar fogo em entidades.
+- Pressione "`R`" ou "`U`" enquanto passa o mouse sobre um item no livro do **Patchouli** para ver suas receitas.
+- Você pode **desconstruir ferramentas do TCon** colocando-as no slot de saída.
+- `Crook` com `Fortune` rende até 2x Redstone da **Red Orchid**. **Isso também funciona com Crooks do Tinkers' Construct!**
+- Multiblocos do `Immersive Engineering` causam lag notável de FPS. **`Entity Culling** pode ser útil aqui!****`
+- Qualquer jogador pode mudar seu apelido com o comando **/nick**.
+- Você pode reabastecer a **Lunch Bag/Box** clicando com o botão direito no inventário com comida.
+- Jogue **Mud Balls** para deixar blocos marrons!
