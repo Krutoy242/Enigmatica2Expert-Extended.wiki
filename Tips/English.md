@@ -44,6 +44,7 @@
 - [MP] Hover over an item in a GUI and press `Shift+T` to show it in chat.
 - [MP] `Crouch + right-click` another player to give them an item.
 - [MP] Hold `F4` to ping a block.
+- [MP] `Time in a Bottle` stops gathering time while **AFK** (via `FTB Utilities`).
 - **PSI Energy** restores when you gather **XP**.
 - Calm down the fastest tool by press "`\`".
 - Press "`Shift+F8`" to refresh your sound device.
