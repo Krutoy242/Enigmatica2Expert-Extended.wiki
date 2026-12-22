@@ -10,7 +10,7 @@
 - Keep your `item cables` short. Not only does it speed up the overall transfer, it is also easier on the server.
 - Use `F7` to see the light levels, `F9` to see the chunk borders, and `Ctrl+B` to see the biome borders.
 - Press `Shift/Sneak` over your grave to retrieve your items.
-- Holding the _Drawer Key_ in your off-hand will automatically lock a newly placed Storage Drawer.
+- Holding the *Drawer Key* in your off-hand will automatically lock a newly placed Storage Drawer.
 - The Immersive Petroleum `Pumpjack` needs an Immersive Engineering `Fluid Pipe` to bedrock to function.
 - `Mob Spawners` can be moved by using a `Drop Of Evil` on them, or by carrying them. (`Shift + Right-Click` by default)
 - You can put the Astral Sorcery `Linking Wand` in your offhand, and it won't stop linking.
@@ -25,7 +25,7 @@
 - `Pile of Ashes` from the Nether are a great early game fuel source.
 - The `Akashic Tome` is a portable bookshelf capable of holding all of your informational books and guides.
 - A 13x13x13 `Compact Machine` is large enough for all of your **Thaumcraft** needs, and will prevent flux from spreading to your base.
-- Growing `Sugar Cane` on _Fertile Soil_ or _Fertilized Dirt_ does not require an adjacent water source.
+- Growing `Sugar Cane` on *Fertile Soil* or *Fertilized Dirt* does not require an adjacent water source.
 - `Mob Farms` will lag less if spread out over a large area. The main load comes from mobs pathing away from each other.
 - **NuclearCraft** machines automatically convert Mekanism **gasses** into their fluid forms, and vice-versa.
 - Utilize the `Quark chest buttons` in your inventory! They help a lot with early game storage management.
@@ -58,11 +58,11 @@
 - Want **/home** command? Craft `Stable Ender Pearl` + `Chat Detector`!
 - Putting a Fluid Bus on an IE Fluid Tank **causes lag**
 - Use **Horologrium** stasis to kill the **Chaos Guardian**
-- **Nocturnal Powder** can be used to spawn rare mobs such as _Blizz_
+- **Nocturnal Powder** can be used to spawn rare mobs such as *Blizz*
 - Blood Magic `Teleposers` allow for easy long-range transportation of Botania **Mana Pools** and Astral Temple **Crystals**. Even works with Sparks!
 - `/integrateddynamics networkdiagnostics` is great to find out what exactly you did with ID that's destroying **TPS**
 - `Need Vis?` Place the `Arcane Workbench` in the **Twilight Forest**!
-- _Environmental Tech_ multiblocks can `share blocks`!
+- *Environmental Tech* multiblocks can `share blocks`!
 - `Heads` with NBT tags in ME terminal cause FPS lag
 - Press "`Shift+C`" to crawl
 - The OP command `/bcore_util regenchunk` regenerates the entire chunk.
@@ -71,7 +71,7 @@
 - Press "`R`" or "`U`" while hovering over an item in the **Patchouli** book to view its recipes.
 - You can **deconstruct TCon tools** by placing them into output slot.
 - `Crook` with `Fortune` yields up to 2x Redstone from **Red Orchid**. **This also works with Tinkers' Construct Crooks!**
-- `Immersive Engineering` multiblocks cause notable FPS lag.  **`Entity Culling** could be handy here!****`
+- `Immersive Engineering` multiblocks cause notable FPS lag.  **`Entity Culling` could be handy here!**
 - Any player can change their nickname with the **/nick** command.
 - You can restock **Lunch Bag/Box** by right-clicking inventory with food.
 - Throw **Mud Balls** to turn blocks brown!

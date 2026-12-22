@@ -10,7 +10,7 @@
 - Mantenha seus `cabos de itens` curtos. Além de acelerar a transferência geral, exige menos do servidor.
 - Use `F7` para ver os níveis de luz, `F9` para ver as bordas dos chunks e `Ctrl+B` para ver as bordas dos biomas.
 - Pressione `Shift/Agachar` sobre sua lápide para recuperar seus itens.
-- Segurar a _Drawer Key_ na mão secundária trancará automaticamente qualquer Storage Drawer recém-colocado.
+- Segurar a *Drawer Key* na mão secundária trancará automaticamente qualquer Storage Drawer recém-colocado.
 - A `Pumpjack` do Immersive Petroleum precisa de um `Fluid Pipe` do Immersive Engineering até a bedrock para funcionar.
 - `Mob Spawners` podem ser movidos usando um `Drop Of Evil` neles, ou carregando-os. (`Shift + Clique Direito` por padrão)
 - Você pode colocar a `Linking Wand` do Astral Sorcery na mão secundária e ela não parará de vincular.
@@ -25,7 +25,7 @@
 - `Pile of Ashes` do Nether são uma ótima fonte de combustível no início do jogo.
 - O `Akashic Tome` é uma estante portátil capaz de guardar todos os seus livros informativos e guias.
 - Uma `Compact Machine` 13x13x13 é grande o suficiente para todas as suas necessidades de **Thaumcraft** e impedirá que o Flux se espalhe para sua base.
-- Cultivar `Sugar Cane` em _Fertile Soil_ ou _Fertilized Dirt_ não requer uma fonte de água adjacente.
+- Cultivar `Sugar Cane` em *Fertile Soil* ou *Fertilized Dirt* não requer uma fonte de água adjacente.
 - `Mob Farms` causarão menos lag se espalhadas por uma área grande. A carga principal vem dos mobs tentando desviar uns dos outros.
 - Máquinas do **NuclearCraft** convertem automaticamente **gases** do Mekanism em suas formas fluidas e vice-versa.
 - Use os `botões de baú do Quark` no seu inventário! Eles ajudam muito no gerenciamento de armazenamento no início do jogo.
@@ -57,11 +57,11 @@
 - Quer o comando **/home**? Fabrique `Stable Ender Pearl` + `Chat Detector`!
 - Colocar um Fluid Bus em um IE Fluid Tank **causa lag**
 - Use estase de **Horologium** para matar o **Chaos Guardian**
-- **Nocturnal Powder** pode ser usado para gerar mobs raros como o _Blizz_
+- **Nocturnal Powder** pode ser usado para gerar mobs raros como o *Blizz*
 - `Teleposers` do Blood Magic permitem transporte fácil de longa distância de **Mana Pools** do Botania e **Crystals** do Astral Temple. Funciona até com Sparks!
 - `/integrateddynamics networkdiagnostics` é ótimo para descobrir exatamente o que você fez com ID que está destruindo o **TPS**
 - `Precisa de Vis?` Coloque a `Arcane Workbench` na **Twilight Forest**!
-- Multiblocos do _Environmental Tech_ podem `compartilhar blocos`!
+- Multiblocos do *Environmental Tech* podem `compartilhar blocos`!
 - `Cabeças` com tags NBT no ME Terminal causam lag de FPS
 - Pressione "`Shift+C`" para rastejar
 - O comando de OP `/bcore_util regenchunk` regenera o chunk inteiro.
@@ -70,7 +70,7 @@
 - Pressione "`R`" ou "`U`" enquanto passa o mouse sobre um item no livro do **Patchouli** para ver suas receitas.
 - Você pode **desconstruir ferramentas do TCon** colocando-as no slot de saída.
 - `Crook` com `Fortune` rende até 2x Redstone da **Red Orchid**. **Isso também funciona com Crooks do Tinkers' Construct!**
-- Multiblocos do `Immersive Engineering` causam lag notável de FPS. **`Entity Culling** pode ser útil aqui!****`
+- Multiblocos do `Immersive Engineering` causam lag notável de FPS. **`Entity Culling` pode ser útil aqui!**
 - Qualquer jogador pode mudar seu apelido com o comando **/nick**.
 - Você pode reabastecer a **Lunch Bag/Box** clicando com o botão direito no inventário com comida.
 - Jogue **Mud Balls** para deixar blocos marrons!
